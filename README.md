@@ -1,34 +1,20 @@
-Al Arafat — Minimal Portfolio
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A clean, fast, and minimal personal portfolio built to showcase my projects, technical skills, and work.
+# Run and deploy your AI Studio app
 
-✨ Features
+This contains everything you need to run your app locally.
 
-• Minimalist Design: Distraction-free layout focused on readability and clean typography.
-• Responsive Layout: Adapts seamlessly across desktop, tablet, and mobile screens.
-• Project Showcase: Highlights key builds with live demos and source code links.
-• Fast & Lightweight: Built without heavy dependencies for instant load times.
+View your app in AI Studio: https://ai.studio/apps/db1d6139-7f02-471c-9e62-d9b0444660e0
 
-🛠️ Built With
+## Run Locally
 
-• Frontend: HTML5, CSS3, JavaScript (update with React, Tailwind, etc., if used)
-• Hosting: GitHub Pages
+**Prerequisites:**  Node.js
 
-🚀 Getting Started
 
-To run this project locally on your machine:
-1. Clone the repositorybash
-git clone https://github.com/alarafat007/minimal-portfolio.git
-Use code with caution.
-2. Navigate to the project folderbash
-cd minimal-portfolio
-Use code with caution.
-3. Open in your browser
-Open index.html directly in your browser or use the Live Server extension in VS Code.
-
-📬 Connect With Me
-
-• GitHub: @alarafat007
-• X (Twitter): @alarafat007 (update handle if different)
-• LinkedIn: Al Arafat (add your profile link)
-Feel free to fork this repository or reach out if you'd like to collaborate!
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

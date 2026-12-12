@@ -1,0 +1,6 @@
+{
+  "name": "Al Arafat Portfolio",
+  "description": "Minimal personal portfolio for Al Arafat, Computer Science undergraduate and frontend developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

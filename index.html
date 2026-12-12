@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al Arafat — CSE Undergraduate &amp; Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Al Arafat, a Computer Science and Engineering undergraduate at United International University focused on clean frontend architecture and user interface design."
+    />
+    <meta property="og:title" content="Al Arafat — CSE Undergraduate & Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Al Arafat, a Computer Science and Engineering undergraduate focused on clean frontend architecture and user interface design."
+    />
+    <!-- Safety Patch for Sandboxed Fetch Getter-Only Climates -->
+    <script>
+      (function() {
+        function patchFetch(obj) {
+          try {
+            const desc = Object.getOwnPropertyDescriptor(obj, 'fetch') || Object.getOwnPropertyDescriptor(Object.getPrototypeOf(obj), 'fetch');
+            if (desc && desc.configurable && !desc.set) {
+              const originalGet = desc.get;
+              let fetchVal = undefined;
+              Object.defineProperty(obj, 'fetch', {
+                configurable: true,
+                enumerable: desc.enumerable,
+                get: function() {
+                  return fetchVal !== undefined ? fetchVal : (originalGet ? originalGet.call(this) : undefined);
+                },
+                set: function(val) {
+                  fetchVal = val;
+                }
+              });
+            }
+          } catch (e) {
+            console.warn('Unable to patch fetch setter:', e);
+          }
+        }
+        patchFetch(window);
+        if (typeof globalThis !== 'undefined') {
+          patchFetch(globalThis);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
